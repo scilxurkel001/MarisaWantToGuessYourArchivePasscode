@@ -200,11 +200,11 @@ wrappers from the packaged EXE requires a Python interpreter on PATH; compiled
 
 ## Acknowledgment
 
-[PySide](https://pypi.org/project/PySide6/) - LGPL License
-[Hashcat](https://hashcat.net/hashcat/) - MIT License
-[7z2Hashcat] (https://github.com/philsmd/7z2hashcat) - 
+- [PySide](https://pypi.org/project/PySide6/) - LGPL License
+- [Hashcat](https://hashcat.net/hashcat/) - MIT License
+- [7z2Hashcat] (https://github.com/philsmd/7z2hashcat) - 
 	"7z2hashcat belongs to the PUBLIC DOMAIN, donated to hashcat, credits MUST go to hashcat and philsmd for their hard work."
-[John the Ripper](https://www.openwall.com/john/) - GPLv2 License
+- [John the Ripper](https://www.openwall.com/john/) - GPLv2 License
 
 This project is licensed under the AGPLv3. External tools such as Hashcat (MIT) and John the Ripper (GPLv2) are not bundled with this repository; 
 	users must download and configure their paths manually to avoid license conflicts.
