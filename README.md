@@ -202,7 +202,7 @@ wrappers from the packaged EXE requires a Python interpreter on PATH; compiled
 
 - [PySide](https://pypi.org/project/PySide6/) - LGPL License
 - [Hashcat](https://hashcat.net/hashcat/) - MIT License
-- [7z2Hashcat] (https://github.com/philsmd/7z2hashcat) - 
+- [7z2Hashcat](https://github.com/philsmd/7z2hashcat) - 
 	"7z2hashcat belongs to the PUBLIC DOMAIN, donated to hashcat, credits MUST go to hashcat and philsmd for their hard work."
 - [John the Ripper](https://www.openwall.com/john/) - GPLv2 License
 
