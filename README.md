@@ -198,6 +198,10 @@ tool paths in the UI. CPU recovery needs no external tools. Running `.py` extrac
 wrappers from the packaged EXE requires a Python interpreter on PATH; compiled
 `zip2john`/`rar2john` executables work without one.
 
+Or even better, open this directory in Codex, and type: 
+"Help me build the package for Windows / macOS / Linux" 
+That’s how `AGENTS.md` came to be.
+
 ## Acknowledgment
 
 - [PySide](https://pypi.org/project/PySide6/) - LGPL License
@@ -207,11 +211,11 @@ wrappers from the packaged EXE requires a Python interpreter on PATH; compiled
 - [John the Ripper](https://www.openwall.com/john/) - GPLv2 License
 
 This project is licensed under the AGPLv3. External tools such as Hashcat (MIT) and John the Ripper (GPLv2) are not bundled with this repository; 
-	users must download and configure their paths manually to avoid license conflicts.
+users must download and configure their paths manually to avoid license conflicts.
 
 ## Platforms
 
 The author performed testing and packaging on Windows. 
-	In theory, it should also work on Linux and macOS; 
-	however, as the author does not have access to these operating systems, 
-	it is not possible to create packages for them or verify whether the software functions correctly in those environments.
+In theory, it should also work on Linux and macOS; 
+however, as the author does not have access to these operating systems, 
+it is not possible to create packages for them or verify whether the software functions correctly in those environments.
