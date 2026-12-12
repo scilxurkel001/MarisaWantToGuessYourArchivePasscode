@@ -1,0 +1,37 @@
+[project]
+name = "marisawanttoguessyourarchivepasscode"
+version = "0.1.0"
+description = "PySide6 dictionary-first archive password recovery"
+readme = "README.md"
+authors = [
+    { name = "Scilxurkel", email = "scilxurkel@outlook.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6>=6.8,<7",
+    "pyzipper>=0.3.6,<0.4",
+    "py7zr>=1.0,<2",
+    "rarfile>=4.2,<5",
+    "lz4>=4.4,<5",
+    "backports-zstd>=1.0,<2 ; python_full_version < '3.14'",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9", "pyinstaller>=6.10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pyright]
+pythonVersion = "3.12"
+
+[project.scripts]
+marisawanttoguessyourarchivepasscode = "marisawanttoguessyourarchivepasscode:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
