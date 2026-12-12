@@ -199,7 +199,7 @@ wrappers from the packaged EXE requires a Python interpreter on PATH; compiled
 `zip2john`/`rar2john` executables work without one.
 
 Or even better, open this directory in Codex, and type: 
-"Help me build the package for Windows / macOS / Linux" 
+"Help me build the package for Windows / macOS / Linux". 
 That’s how `AGENTS.md` came to be.
 
 ## Acknowledgment
